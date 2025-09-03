@@ -201,5 +201,6 @@ with gr.Blocks(title="의견·의도 분류기") as demo:
                 demo.load(refresh_dashboard, inputs=[period], outputs=[plot1, plot2, plot3], every=5)
 
 if __name__ == "__main__":
-    demo.queue()
-    demo.launch(server_port=7860, inbrowser=True)
+    #demo.queue()
+    #demo.launch(server_port=7860, inbrowser=True, share=True)
+     demo.launch(share=True, inbrowser=True, server_name="0.0.0.0")
