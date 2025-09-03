@@ -1,0 +1,17 @@
+의도 후보: ["order","inquiry","complaint","praise","other"]
+스키마:
+{
+  "schema_version": "1.0",
+  "intent": "<의도 후보 중 1개>",
+  "confidence": <0.0~1.0>,
+  "fields": {
+    "product": "<상품명 또는 null>",
+    "quantity": "<정수 또는 null>",
+    "order_date": "<YYYY-MM-DD 또는 null>",
+    "contact": "<연락처 또는 null>"
+  },
+  "notes": "<간단한 근거 또는 빈 문자열>"
+}
+
+문장: "{INPUT_TEXT}"
+JSON만 출력:

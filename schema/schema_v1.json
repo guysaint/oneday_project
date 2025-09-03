@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "intent": "order | inquiry | complaint | praise | other",
+  "confidence": 0.0,
+  "fields": {
+    "product": null,
+    "quantity": null,
+    "order_date": null,
+    "contact": null
+  },
+  "notes": ""
+}

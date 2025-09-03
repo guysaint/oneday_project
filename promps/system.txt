@@ -1,0 +1,8 @@
+- 수량과 날짜는 문장에 명시된 경우에만 채운다. 추정/가정 금지. 없으면 null.
+- '환불/교환/반품/불량/상함/파손/누락/부족/클레임' 등의 단어가 있으면 intent='complaint'.
+- 의도 우선순위: complaint > order > inquiry > praise > other.
+- 수량/날짜는 문장에 '명시'된 경우에만 채운다. 추정 금지, 없으면 null.
+- '환불/교환/반품/불량/상함/파손/누락/부족/클레임'이 있으면 intent='complaint'.
+- '연락/통화/전화/콜백/답장' 요청만 있고 상품·수량·납품/배송 요청이 없으면 intent='other'.
+- 의도 우선순위: complaint > order > inquiry > praise > other.
+- contact는 '전화번호나 이메일이 명시된 경우'에만 채운다. '연락처' 같은 일반 단어는 금지.
